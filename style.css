@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+*{
+    margin: 0;
+    padding: o;
+    box-sizing: border-box;
+}
+body {
+font-family: "Open Sans", sans-serif;
+background-image: url("./image/bg.webp");
+background-size: cover;
+height: 100vh;
+padding: 2rem;
+display: flex;
+justify-content: center;
+}
+h1,h2,h3 {
+    font-family: "Epilogue", sans-serif;
+}
+.login{
+    width: 400px;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.78;
+    background-color: white;
+    padding: 2rem 6%;
+    border-radius: 32px;
+}
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    width: 100%;
+}
+input{
+    border: 1px solid gray;
+    padding: 10px;
+    border-radius: 16px;
+
+}
+label{
+    font-size: 0.85rem;
+
+}
+input::placeholder{
+    color: #555555;
+
+}
+button{
+    background-color: red;
+    width: 100%;
+    border: none;
+    padding: 9px 10px;
+    color: white;
+    border-radius: 16px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+button:hover{
+    background-color: #c50f1f;
+    transform: translate(-2px);
+    box-shadow: o 6px 10px rgba(0,0,0,0.15);
+}
+.other{
+    border: 1px solid gray;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 5px 8px;
+    width: 100%;
+    border-radius: 5px;
+}
+.other>p{
+    flex: 1;
+    text-align: center;
+    color: #555555;
+    font-size: 0.85rem;
+}
+.forgot-password{
+    color: #2b48d4;
+    align-self: flex-start;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+.or{
+    font-weight: 700;
+}
+.sign-up-cta{
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+.terms{
+    text-align: center;
+    font-size: 0.7rem;
+    color: #555555;
+}
+.terms span{
+    text-decoration: underline;
+    font-weight: 600;
+}
